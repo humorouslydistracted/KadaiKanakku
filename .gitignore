@@ -1,0 +1,30 @@
+# Android build output
+*.apk
+*.aab
+*.ap_
+*.aar
+*.dex
+*.class
+build/
+.gradle/
+.gradle-codex/
+.gradle-local/
+.kotlin/
+
+# Local machine config
+local.properties
+keystore.properties
+*.jks
+*.keystore
+
+# IDE files
+.idea/
+*.iml
+
+# Logs and OS files
+*.log
+.DS_Store
+Thumbs.db
+
+# Archives
+*.zip
